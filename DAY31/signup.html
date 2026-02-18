@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>signup</title>
+    <style>
+        .output{
+            display: none;
+        }
+        h2{
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <fieldset>
+            <label for="firstname">First Name:</label>
+            <input type="text"> <br><br>
+            <label for="lastname">Last Name :</label>
+            <input type="text"> <br><br>
+            <label for="username">User Name:</label>
+            <input type="text"> <br><br>
+            <label for="passward">Passward :</label>
+            <input type="text"> <br><br>
+            <button>signup</button> <br><br>
+            <label for="login">if already have account click her to</label>
+            <button>login</button>
+        </fieldset>
+        <div class="output">
+            <p>Your first name <span></span></p>
+            <p>Your last name <span></span></p>
+            <p>Your user name <span></span></p>
+            <p>Your passward <span></span></p>
+            <button>submit</button>
+        </div>
+        <h2>Your signup is succesfully completed <a href="./login.html">login</a></h2>
+    </main>
+</body>
+
+<script>
+    let fset = document.getElementsByTagName("fieldset")[0];
+    let op = document.getElementsByTagName("div")[0];
+
+    let fname = document.getElementsByTagName("input")[0];
+    let lname = document.getElementsByTagName("input")[1];
+    let uname = document.getElementsByTagName("input")[2];
+    let pswd = document.getElementsByTagName("input")[3];
+
+    let btn = document.getElementsByTagName("button")[0];
+
+    let fn = document.getElementsByTagName("span")[0];
+    let ln = document.getElementsByTagName("span")[1];
+    let un = document.getElementsByTagName("span")[2];
+    let pw = document.getElementsByTagName("span")[3];
+
+    let btn2 = document.getElementsByTagName("button")[2];
+
+    let h = document.getElementsByTagName("h2")[0];
+
+    btn.onclick=()=>{
+        op.style.display="block";
+        fset.style.display="none";
+
+        fn.innerText=fname.value;
+        ln.innerText=lname.value;
+        un.innerText=uname.value;
+        pw.innerText=pswd.value;
+
+        localStorage.setItem("first name",fname.value)
+        localStorage.setItem("last name",lname.value)
+        localStorage.setItem("username",uname.value)
+        localStorage.setItem("passward",pswd.value)
+
+    }
+    btn2.onclick=()=>{
+        op.style.display="none";
+
+        h.style.display="block";
+    }
+</script>
+</html>

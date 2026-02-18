@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>day40</title>
+</head>
+<body>
+    <!-- <h1 id="h1">gana</h1>
+    <script>
+        document.getElementById("h1");
+        try{
+        documnet.write("testing");
+        }
+        catch(err){
+            console.error("Error found",err)
+        }
+        document.write("printing");
+        console.log("After error");
+        documnet.write("executed");
+    </script> -->
+    <script>
+        function fname(){
+            return()=>{
+                console.log("function executed")
+                a="recursive";
+                b="coders";
+                // console.log("a"+"b"+"c");
+                console.log({a} && {b});
+            }
+        }
+        let fun = fname();
+
+        fun();
+    </script>
+</body>
+</html>

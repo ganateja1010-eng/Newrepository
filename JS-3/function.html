@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>function</title>
+</head>
+<body>
+    <h1 id="h1" onclick="f1()" onmouseover="f2()" ondblclick="f3()">Text in h1</h1>
+    <h1 id="h2">Text in h2</h1>
+    <h1 id="h3">Text in h3</h1>
+    <h1 id="h4">Text in h4</h1>
+
+    <script>
+        a1=document.getElementById("h1");
+        a2=document.getElementById("h2");
+        a3=document.getElementById("h3");
+        a4=document.getElementById("h4");
+
+  
+        // console.log(a2);
+        // console.log(a3);
+        // console.log(a4);
+
+        function f1(){
+            // console.log(a1);
+            a1.style.color ="red";
+            a1.style.background="blue";
+        }
+        function f2(){
+            a1.style.background ="blue";
+        }
+        function f3(){
+            a1.style.color="black";
+            a1.style.background="white";
+        }
+    </script>
+</body>
+</html>

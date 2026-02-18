@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        h1{
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <fieldset>
+        <label for="username">User Name:</label>
+        <input type="text"><br><br>
+        <label for="passward">Passward:</label>
+        <input type="text"><br><br>
+        <button>login</button>
+    </fieldset>
+    <h1> login succesfully complited</h1>
+</body>
+    <script>
+        let fset = document.getElementsByTagName("fieldset")[0];
+
+        let luname = document.getElementsByTagName("input")[0];
+        let lpswd = document.getElementsByTagName("input")[1];
+
+        let btn = document.getElementsByTagName("button")[0];
+
+        let h = document.getElementsByTagName("h1")[0];
+        // console.log(pswd);
+        // console.log(uname);
+        btn.onclick=()=>{
+            let un=localStorage.getItem("username");
+            let ps=localStorage.getItem("passward");
+            console.log(un);
+            console.log(ps);
+
+            console.log(luname);
+            console.log(lpswd);
+
+            if(luname.value===un && lpswd.value===ps){
+                alert("login success");
+                fset.style.display="none";
+                h.style.display="block"; 
+            }
+            else{
+                alert("invalid input");
+            }
+        }
+    </script>
+</html>

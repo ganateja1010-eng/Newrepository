@@ -1,0 +1,98 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+main{
+    height: 100vh;
+    width: 100vw;
+    background-color: brown;
+}
+header{
+    height: 30%;
+    width: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+}
+h1{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+}
+h2{
+    height: 100px;
+    width: 300px;
+    background-color: red;
+}
+h3{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+    margin-right: 50px;
+}
+nav{
+    height: 70vh;
+    width: 100vw;
+    background-color: black;
+    display: flex;
+}
+h4{
+    height: 100%;
+    width: 33.3%;
+    background-color: aqua;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+section{
+    height: 100px;
+    width: 300px;
+    background-color: red;
+}
+div{
+    height: 300px;
+    width: 100px;
+    background-color: red;
+}
+h5{
+    height: 100%;
+    width: 33.3%;
+    background-color: blueviolet;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+aside{
+    height: 300px;
+    width: 100px;
+    background-color: red;
+}
+article{
+    height: 100px;
+    width: 300px;
+    background-color: red;
+}
+aside{
+    height: 300px;
+    width: 100px;
+}
+h6{
+    height: 100%;
+    width: 33.3%;
+    background-color: brown;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+p{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+}
+footer{
+    height: 300px;
+    width: 300px;
+    background-color: red;
+}

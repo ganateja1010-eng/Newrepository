@@ -1,0 +1,16 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+nav{
+    height: 100vh;
+    width: 100vw;
+   /* background-color: darkolivegreen;*/
+    display: flex;
+    justify-items: center;
+}
+h1{
+    height: 10%;
+    width: 100%;
+   /* background-color: aqua;*/
+}
